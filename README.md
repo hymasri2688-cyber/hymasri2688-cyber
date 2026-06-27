@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Hymasri 👋
 
-<!--
-**hymasri2688-cyber/hymasri2688-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Data Scientist based in Scotland.
 
-Here are some ideas to get you started:
+## 🎓 Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- NPA Data Science & Artificial Intelligence (SCQF Level 6)
+- PDA Software Development (SCQF Level 7)
+- NPA Software Development (SCQF Level 6)
+
+## 💻 Technical Skills
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- HTML & CSS
+- Google Colab
+- Microsoft Excel
+
+## 📊 Interests
+
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Statistics
+- Data Visualisation
+
+## 🌱 Currently Learning
+
+- Machine Learning
+- SQL
+- Deep Learning
+- Git & GitHub
+
+## 🚀 Projects
+
+- COVID-19 ICU Prediction
+- Website Development
+- Agile Software Development
+
+Thanks for visiting my profile!
